@@ -56,7 +56,7 @@
   },
   "dependencies": {
     "@actions/core": "^1.10.2",
-    "@actions/github": "^6.0.0",
+    "@actions/github": "^6.0.1",
     "@langchain/anthropic": "^0.3.11",
     "@octokit/plugin-paginate-rest": "^11.3.6",
     "@octokit/rest": "^21.0.2",
@@ -68,7 +68,7 @@
     "minimatch": "^10.0.1",
     "node-fetch": "^3.3.2",
     "parse-diff": "^0.11.1",
-    "typeorm": "^0.3.20"
+    "typeorm": "^0.3.27"
   },
   "devDependencies": {
     "@types/jest": "^29.5.14",
